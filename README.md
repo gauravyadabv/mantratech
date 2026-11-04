@@ -74,7 +74,7 @@ This section is **not a full CMS**, but works as a **functional practice module*
 git clone https://github.com/gauravyadabv/mantratech.git
 
 # Move into the project directory
-cd Software-Company-Website-Project
+cd mantratech
 
 # Install dependencies
 npm install
