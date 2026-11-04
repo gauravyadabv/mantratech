@@ -71,7 +71,7 @@ This section is **not a full CMS**, but works as a **functional practice module*
 ## ⚡ How to Run Locally
 ```bash
 # Clone the repository
-git clone https://github.com/owais-khan-zai/Software-Company-Website-Project.git
+git clone https://github.com/gauravyadabv/mantratech.git
 
 # Move into the project directory
 cd Software-Company-Website-Project
